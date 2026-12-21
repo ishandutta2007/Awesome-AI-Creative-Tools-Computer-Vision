@@ -103,6 +103,7 @@ The table is sorted in **descending order by GitHub Stars_Count**.
 | **[prs-eth/Marigold](https://github.com/prs-eth/Marigold)** | [![Stars](https://img.shields.io/github/stars/prs-eth/Marigold?style=social&color=white)](https://github.com/prs-eth/Marigold/stargazers) | `Apache-2.0` | 🏔️ Fine-grained monocular depth and surface-normal estimation powered by affine-invariant latent diffusion priors. |
 | **[piddnad/DDColor](https://github.com/piddnad/DDColor)** | [![Stars](https://img.shields.io/github/stars/piddnad/DDColor?style=social&color=white)](https://github.com/piddnad/DDColor/stargazers) | `Apache-2.0` | 🎨 Dual-decoder transformer architecture for rich, artifact-free historical image and landscape colorization. |
 | **[1picassoai/coachwhip](https://github.com/1picassoai/coachwhip)** | [![Stars](https://img.shields.io/github/stars/1picassoai/coachwhip?style=social&color=white)](https://github.com/1picassoai/coachwhip/stargazers) | `MIT` | 🐍 Lightweight computer-vision toolkit and modular pipeline designed for chaining automated creative workflows and image processing scripts. |
+| **[AceDataCloud/SeedreamMCP](https://github.com/AceDataCloud/SeedreamMCP)** | [![Stars](https://img.shields.io/github/stars/AceDataCloud/SeedreamMCP?style=social&color=white)](https://github.com/AceDataCloud/SeedreamMCP/stargazers) | `MIT` | Recovers positioned layers and styled text from a flattened image using Seedream 5.5; Python MCP adapter for a metered hosted API. |
 
 ---
 
